@@ -12,19 +12,19 @@
 
 **Slim — right for most people** (needs internet once, during setup):
 
-**[Download Valence 1.9.3 slim (.msi)](https://github.com/HelixAILabs/Valence/releases/download/v1.9.3/Valence-1.9.3-slim.msi)**
+**[Download Valence 1.9.4 slim (.msi)](https://github.com/HelixAILabs/Valence/releases/download/v1.9.4/Valence-1.9.4-slim.msi)**
 
-Windows 10/11 (64-bit) · 121.94 MB · 7-day free trial, then **$59.95 once** · fully offline after setup · no subscription
+Windows 10/11 (64-bit) · 122.07 MB · 7-day free trial, then **$59.95 once** · fully offline after setup · no subscription
 
-> **SHA-256:** `524569F3BC857FCCFB94DB0092C2BD3215FC667D95654E6EC837AC0D80573B6C`
+> **SHA-256:** `1A65C9F1A3F744F11CE375E0160B058ED4573EF1392BE7A5E8654E60B97B1F49`
 
 **All-in-one — for offline / locked-down machines** (every backend bundled, nothing to fetch):
 
-**[Download Valence 1.9.3 (.msi)](https://github.com/HelixAILabs/Valence/releases/download/v1.9.3/Valence-1.9.3.msi)**
+**[Download Valence 1.9.4 (.msi)](https://github.com/HelixAILabs/Valence/releases/download/v1.9.4/Valence-1.9.4.msi)**
 
-Windows 10/11 (64-bit) · 620.46 MB
+Windows 10/11 (64-bit) · 620.59 MB
 
-> **SHA-256:** `220BFAC51559297147E430ACBBBD501EAD7B9CDA3A8F8A40ECD101474F2EF38A`
+> **SHA-256:** `1CE4BBA87BA7A0118192B423A9C7A78EA39DB4B2C6CBE7AE4F2666C5359B9119`
 > Both installers are unsigned, so Windows SmartScreen may warn you — click **More info → Run anyway**. Existing installs upgrade in place (and keep their flavor).
 
 ### Which download?
@@ -33,7 +33,7 @@ The lighter install we promised is here. **Slim** takes one quick look at your h
 
 | | Slim | All-in-one |
 |---|---|---|
-| Download size | 121.94 MB | 620.46 MB |
+| Download size | 122.07 MB | 620.59 MB |
 | Graphics backends | fetched for your card | all bundled |
 | Internet at setup | once | never |
 | Works offline after | yes | yes |
@@ -59,7 +59,8 @@ A private, controlled, curated space for working with AI — local or cloud, all
 
 | Version | Date | Summary |
 |---------|------|---------|
-| **[1.9.3](https://helixailabs.github.io/Valence/2026/12/02/valence-1-9-3.html)** &nbsp;_(latest)_ | Dec 2, 2026 | AI Workspace is on by default for adult profiles using a local model: it checks the clock, calculates, searches the web or reads a page before answering; each fact carries a source number, and a source title opens the page; a plain notice when web search has no key. |
+| **[1.9.4](https://helixailabs.github.io/Valence/2026/12/05/valence-1-9-4.html)** &nbsp;_(latest)_ | Dec 5, 2026 | Local-model chats search your attached folders and files before each message; named films, people, books, places and events are checked on Wikipedia first; large models that do not fit an NVIDIA card run faster; the band across the top of the window is gone. |
+| **[1.9.3](https://helixailabs.github.io/Valence/2026/12/02/valence-1-9-3.html)** | Dec 2, 2026 | AI Workspace is on by default for adult profiles using a local model: it checks the clock, calculates, searches the web or reads a page before answering; each fact carries a source number, and a source title opens the page; a plain notice when web search has no key. |
 | **[1.9.2](https://helixailabs.github.io/Valence/2026/11/19/valence-1-9-2.html)** | Nov 19, 2026 | A recovery key for the parental password; Ripple, a living background behind the conversation; links in Kids chats stay closed; print a child's conversation; updates are checked before they install; Kids crisis-alert and link fixes. |
 | **[1.9.1](https://helixailabs.github.io/Valence/2026/10/19/valence-1-9-1.html)** | Oct 19, 2026 | Kids chats a parent continued in an earlier version are recognised as Kids chats, so pictures, HIVE and the cloud prompt protect them too; setup screen no longer says "slim" on every installer. |
 | **[1.9.0](https://helixailabs.github.io/Valence/2026/10/19/valence-1-9-0.html)** | Oct 19, 2026 | See what the model is thinking; Stop works from the first second; scroll up and it stays put; tool steps show as steps; long local chats keep going; the local AI restarts itself; stronger Kids protections; images in replies load only when you click; voice typing paused (no audio to Microsoft). |
