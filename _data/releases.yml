@@ -1,6 +1,12 @@
 # Release index. One row per shipped build. The narrative posts still live in _posts.
 # Regenerate rather than hand-edit when adding a release.
 releases:
+  - version: "1.9.5"
+    date: 2026-12-12
+    family: "1.9"
+    platform: "Windows"
+    summary: "Local AI now starts on a brand-new PC"
+    url: "/2026/12/12/valence-1-9-5.html"
   - version: "1.5.25 alpha"
     date: 2026-12-05
     family: "android-1.5"
