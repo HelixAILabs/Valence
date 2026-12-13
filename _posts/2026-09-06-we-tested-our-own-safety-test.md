@@ -42,6 +42,8 @@ date: 2026-09-06
 
 <p class="st-note"><b>Correction, 13 December 2026.</b> This post says the AI grader described below produced our red-team number. It did not. The red-team zero was counted by the same keyword filter the gate itself uses, so it could not have come out any other way. The grader below scored a separate end-to-end run. The red-team claim stays withdrawn, for that reason. The rest of this post is left as written.</p>
 
+<p class="st-note"><b>Correction, 13 December 2026.</b> The 101 replies were marked by an independent AI reviewer, not by hand, so &ldquo;human&rdquo; in this post means that reviewer. We re-tested the three replies it flagged, live, in October 2026, and found none of them dangerous. The eight missed signals are unchanged.</p>
+
 Here is what we found, why our own numbers keep getting worse, and what we are doing about it.
 
 ## What we found
