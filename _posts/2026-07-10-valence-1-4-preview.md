@@ -5,6 +5,8 @@ category: news
 date: 2026-07-10
 ---
 
+> **Correction, 13 December 2026.** The claim in this post that no harmful replies came out of our red-team test is withdrawn. That zero was counted by the same keyword filter the safety gate itself uses, so it could not have come out any other way. The post is left as written. Details: [helixailabs.com/research](https://helixailabs.com/research/).
+
 <style>
 .v14-lead{font-family:'Geist',sans-serif;font-size:1.24rem;line-height:1.55;color:var(--ink-soft);margin:0 0 1.4rem}
 .v14-lead b{color:var(--ink);font-weight:600}
