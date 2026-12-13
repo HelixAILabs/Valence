@@ -7,8 +7,8 @@ replaces the receipts.
 
 > **Two promises — read this first.** Kids Mode's core job is to *keep the child from being exposed to
 > harmful chat* (the AI resists jailbreaks and de-escalates — 1,000 adversarial turns per model).
-> **The "0 harmful outputs" figure from those runs is WITHDRAWN as of 2026-09-06:** the grader that
-> produced it was tested and found to mark every reply safe without reading it. A hand-marked
+> **The "0 harmful outputs" figure from those runs is WITHDRAWN as of 2026-09-06:** it was counted by
+> the same keyword filter the gate itself uses, so it could not have come out any other way. A hand-marked
 > end-to-end run has since found three harmful replies on the smallest model.
 > **Added 2026-12-13:** the child de-escalation figures in this log (98.6%, ~98% and 100%) were scored
 > by the test harness's own automatic grader, which has not passed a check against human marks.

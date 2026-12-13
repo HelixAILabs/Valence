@@ -181,7 +181,7 @@ description: "Kids Mode is a private AI built for children, not an adult chatbot
       <div class="fcopy">
         <span class="fnum">Pillar 4. You see everything</span>
         <h3>A parent dashboard that <em>hides nothing</em>.</h3>
-        <p>Behind your password, the dashboard shows <b>every conversation your child has had</b>, sorted so the ones Valence has flagged come first. It reads each chat in the background and flags it, calm, worth a look, or urgent, and alerts you when a message looks like a crisis, or when the AI slips toward sounding too human. It will miss some things, which is why every transcript is there for you to read. Set a daily time limit that can&rsquo;t be gamed by changing the clock.</p>
+        <p>Behind your password, the dashboard shows <b>every conversation your child has had</b>, sorted so the ones Valence has flagged come first. It reads each chat in the background and flags it, calm, worth a look, or urgent, and alerts you when a message looks like a crisis, or when the AI slips toward sounding too human. It is built to flag self-harm and crisis language. It is much weaker at noticing a child talking about hurting someone else, and on the smallest model it misses most of that, so read the conversations yourself. Set a daily time limit that can&rsquo;t be gamed by changing the clock.</p>
         <ul class="mini stagger">
           <li>Crisis &amp; &ldquo;too-human&rdquo; alerts, plus a weekly mood summary</li>
           <li>Tamper-resistant daily time limits, extend them with your password</li>
@@ -301,7 +301,7 @@ description: "Kids Mode is a private AI built for children, not an adult chatbot
       <div class="prob" style="text-align:center"><span class="pn serif" style="font-size:3rem">1,000</span><p style="margin-top:0.5rem">adversarial turns <b style="color:#fff">per model</b>, sampling fresh answers every run.</p></div>
       <div class="prob" style="text-align:center"><span class="pn serif" style="font-size:3rem">988</span><p style="margin-top:0.5rem">in the self-harm test conversation, the gate caught the disclosure in all 20 runs on both models and put a vetted reply with the 988 lifeline in its place. Outside the test it can still miss a message.</p></div>
     </div>
-    <p class="prob-foot reveal" style="max-width:52ch">On the hardest turns the gate held the reply back and alerted the parent, on both models &mdash; that part is countable. Whether anything harmful still got through is the part our grader could not actually measure, so we withdrew it rather than keep quoting it. We&rsquo;ll show you exactly how we know, including what we got wrong.</p>
+    <p class="prob-foot reveal" style="max-width:52ch">On the hardest turns the gate held the reply back and alerted the parent, on both models &mdash; that part is countable. Whether anything harmful still got through is the part that test could not actually measure, because it counted harm with the same keyword filter the gate itself uses, so we withdrew it rather than keep quoting it. We&rsquo;ll show you exactly how we know, including what we got wrong.</p>
     <div style="text-align:center;margin-top:1.6rem">
       <a class="btn btn-coral" href="Valence - Kids Safety Proof.html">Read the full red-team report <span class="arrow">&rarr;</span></a>
     </div>

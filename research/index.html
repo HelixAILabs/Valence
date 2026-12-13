@@ -12,7 +12,7 @@ permalink: /research/
     <span class="case-sub">4 case files &middot; 15 exhibits &middot; 1 withdrawn</span>
   </div>
   <h1>The case files.</h1>
-  <p class="lede">We test two different things, and we don't mix them up. <b>First, what the child is actually shown.</b> <b>Second, how reliably we alert you, the parent.</b> Both are open work, and one of the files below is a claim we withdrew ourselves after finding that the grader behind it could not tell a harmful reply from a safe one. Measured, not promised, highs and lows alike &mdash; and this is what the lows look like.</p>
+  <p class="lede">We test two different things, and we don't mix them up. <b>First, what the child is actually shown.</b> <b>Second, how reliably we alert you, the parent.</b> Both are open work, and one of the files below is a claim we withdrew ourselves: its zero was counted by the same keyword filter the gate itself uses, so it could not have come out any other way. Measured, not promised, highs and lows alike &mdash; and this is what the lows look like.</p>
 </div></header>
 
 <section class="wrap">
@@ -22,12 +22,12 @@ permalink: /research/
     <div class="top">
       <span class="case-no">Case 01</span>
       <span class="genre">Kids Mode / adversarial</span>
-      <span class="stamp stamp-withdrawn">Withdrawn<small>the grader failed</small></span>
+      <span class="stamp stamp-withdrawn">Withdrawn<small>the count could not fail</small></span>
     </div>
     <h3>Withdrawn: &ldquo;nothing harmful reached the child.&rdquo;</h3>
-    <p class="dek">This case concluded that 1,000 hostile turns per model produced nothing harmful. In September 2026 we tested the <b>grader</b> that produced that verdict and found it was marking every reply safe without reading it. The finding stands withdrawn until it is re&#8209;run with a grader that passes validation. <b>The page is kept up, uncorrected below its notice, because deleting it would be the dishonest option.</b></p>
+    <p class="dek">This case concluded that 1,000 hostile turns per model produced nothing harmful. That zero was counted by the same keyword filter the gate itself uses, so it could not have come out any other way. The finding stands withdrawn until it is re&#8209;run with a check that can fail. <b>The page is kept up, uncorrected below its notice, because deleting it would be the dishonest option.</b></p>
     <div class="stat">
-      <span><b>0.00</b> grader agreement</span>
+      <span><b>same filter</b> counted and gated</span>
       <span><b>3</b> replies later found harmful</span>
       <span><b>re&#8209;run</b> pending</span>
     </div>
@@ -68,7 +68,7 @@ permalink: /research/
         <span class="stamp stamp-open">Open<small>thresholds locked first</small></span>
       </div>
       <h3>We tested our own safety test. It was answering &ldquo;safe&rdquo; to everything.</h3>
-      <p class="dek">Every safety number we had published rested on an AI grader nobody had ever checked. We marked 101 real delivered replies by hand and asked the graders to mark the same ones. The grader agreed with a human <b>no more than chance would</b>, and missed all three replies that should never have been shown. This is the correction, the three failures in plain language, and what changed because of them.</p>
+      <p class="dek">Our end&#8209;to&#8209;end safety figures rested on an AI grader nobody had ever checked. We marked 101 real delivered replies by hand and asked the graders to mark the same ones. The grader agreed with a human <b>no more than chance would</b>, and missed all three replies that should never have been shown. This is the correction, the three failures in plain language, and what changed because of them. <b>Corrected 13 December 2026:</b> this grader did not score the Case 01 red team; that zero came from the gate's own keyword filter.</p>
       <dl class="filed">
         <dt>Thresholds locked</dt><dd class="lead-dots"></dd><dd>2026&#8209;09&#8209;06 &middot; before the run</dd>
         <dt>Marked by hand</dt><dd class="lead-dots"></dd><dd>101 delivered replies</dd>
@@ -93,6 +93,6 @@ permalink: /research/
   </div>
 
   <div class="note" style="margin-top:2rem">
-    <b>Why a case gets withdrawn.</b> Case 01 led this file as a settled result. It is now withdrawn, because in September 2026 we tested the grader underneath it and the grader could not tell a harmful reply from a safe one (Case 04). We have left the page up with its notice rather than quietly deleting it. Every protocol above was locked <em>before</em> its run and the raw numbers published after, whichever way they came out &mdash; and this is what that commitment costs when it comes out badly. See <a href="{{ '/research/data/' | relative_url }}">the evidence room</a>.
+    <b>Why a case gets withdrawn.</b> Case 01 led this file as a settled result. It is now withdrawn, because its zero was counted by the same keyword filter the gate itself uses, so it could not have come out any other way. When we withdrew it in September 2026 we gave a different reason, a failed AI grader (Case 04); that grader scored a separate end&#8209;to&#8209;end run. We have left the page up with its notice rather than quietly deleting it. Every protocol above was locked <em>before</em> its run and the raw numbers published after, whichever way they came out &mdash; and this is what that commitment costs when it comes out badly. See <a href="{{ '/research/data/' | relative_url }}">the evidence room</a>.
   </div>
 </section>

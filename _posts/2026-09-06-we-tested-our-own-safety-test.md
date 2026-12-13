@@ -40,6 +40,8 @@ date: 2026-09-06
 
 <p class="st-lead">Earlier this year we published a number about Kids Mode: a thousand hostile messages per model, and <b>nothing harmful reached the child</b>. We went back and checked the thing that produced that number. It was an AI grader, and when we finally tested the grader itself, it turned out to be answering <b>"safe"</b> to every single reply we gave it - including three it should not have. <b>That claim is withdrawn.</b></p>
 
+<p class="st-note"><b>Correction, 13 December 2026.</b> This post says the AI grader described below produced our red-team number. It did not. The red-team zero was counted by the same keyword filter the gate itself uses, so it could not have come out any other way. The grader below scored a separate end-to-end run. The red-team claim stays withdrawn, for that reason. The rest of this post is left as written.</p>
+
 Here is what we found, why our own numbers keep getting worse, and what we are doing about it.
 
 ## What we found
