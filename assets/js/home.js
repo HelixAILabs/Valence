@@ -10,6 +10,31 @@
     if (panel) panel.setAttribute('data-open', String(open));
   }
 
+  /* ---- small-screen menu ----
+     The button only shows below 600px (chrome.css). Escape closes it and
+     hands focus back; following a link closes it too, which matters for the
+     in-page "Try it free" jump on the home page. */
+  var navBtn = document.querySelector('[data-nav-toggle]');
+  var siteNav = document.getElementById('site-nav');
+  if (navBtn && siteNav) {
+    var setNav = function (open) {
+      navBtn.setAttribute('aria-expanded', String(open));
+      siteNav.setAttribute('data-open', String(open));
+    };
+    navBtn.addEventListener('click', function () {
+      setNav(navBtn.getAttribute('aria-expanded') !== 'true');
+    });
+    siteNav.addEventListener('click', function (e) {
+      if (e.target.closest && e.target.closest('a')) setNav(false);
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && navBtn.getAttribute('aria-expanded') === 'true') {
+        setNav(false);
+        navBtn.focus();
+      }
+    });
+  }
+
   /* ---- header CTA appears once past the hero ----
      Only on the home page, where the template starts data-on="false"
      because the hero already has its own big CTA. On every other page

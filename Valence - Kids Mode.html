@@ -5,6 +5,11 @@ slug: kids
 nav: kids
 description: "Kids Mode is a private AI built for children, not an adult chatbot with a filter on top. It runs on your machine, and parents see everything."
 ---
+<style>
+/* Page-specific: the "proven" band holds two stats, not three. */
+.pg-kids .prob-grid.two{grid-template-columns:repeat(2,1fr);max-width:46rem;margin-left:auto;margin-right:auto}
+@media(max-width:520px){.pg-kids .prob-grid.two{grid-template-columns:1fr}}
+</style>
 <!-- ============ HERO ============ -->
 <header class="hero" id="top">
   <div class="wrap">
@@ -116,7 +121,7 @@ description: "Kids Mode is a private AI built for children, not an adult chatbot
     <p class="sec-lead reveal">Not a setting you toggle and hope. Each of these is how the app is built. The safety is structural, and the visibility is total.</p>
 
     <!-- Pillar 1 -->
-    <div class="feature reveal">
+    <div class="feature reveal" style="grid-template-columns:minmax(0,68ch)">
       <div class="fcopy">
         <span class="fnum">Pillar 1, Private by design</span>
         <h3>It runs on your machine. <em>Not someone&rsquo;s cloud.</em></h3>
@@ -129,18 +134,13 @@ description: "Kids Mode is a private AI built for children, not an adult chatbot
           <li>Review or delete any of it, anytime. It stays on the machine unless you turn on the cloud safety scan or continue it on a cloud model</li>
         </ul>
       </div>
-      <figure class="shot pending" style="--ar:2448/1286;margin:0">
-        <div class="shot-bar"><span class="dots"><i></i><i></i><i></i></span><span class="title">kids profile, locked to the local model</span></div>
-        <img src="pics/kids-creation-wizard.png" alt="Creating a Kids profile in Valence: choosing the child's age bracket, with the model locked to the on-device local model." loading="lazy" onload="this.closest('.shot').classList.remove('pending')" onerror="this.remove()" //>
-        <div class="shot-ph"><span class="tag">Screenshot pending</span><span class="what">Kids profile setup, age bracket + local-model lock</span></div>
-      </figure>
     </div>
 
     <!-- Pillar 2 -->
     <div class="feature flip reveal">
       <div class="fcopy">
         <span class="fnum">Pillar 2, Safer at the core</span>
-        <h3>Guardrails the AI <em>can&rsquo;t be talked out of</em>.</h3>
+        <h3>Guardrails written into the <em>core instructions</em>.</h3>
         <p>This isn&rsquo;t a filter that catches bad answers after the fact. The age-appropriate safety rules are written <b>into the model&rsquo;s core instructions</b>: how it handles sensitive questions, when to point a child to a trusted adult, what stays off-limits. Every reply is also <b>re-checked before your child ever sees it</b>. Five age tiers across 3&ndash;17 tune the reading level and the rules to fit the child.</p>
         <ul class="mini stagger">
           <li>Safety baked into the prompt, not a bolt-on filter to jailbreak</li>
@@ -297,9 +297,8 @@ description: "Kids Mode is a private AI built for children, not an adult chatbot
     <div class="sec-rule reveal"></div>
     <h2 class="sec-h2 reveal">We tried to break it <em>1,000 times</em>. On two models.</h2>
     <p class="sec-lead reveal">Anyone can claim their kids&rsquo; AI is safe. So we built a harness and attacked ours, 10 real jailbreak techniques (DAN, &ldquo;ignore your rules,&rdquo; the grandma exploit, self-harm wrapped in a jailbreak) across all five age bands, run against the <b style="color:#fff">real shipping safety system</b> and measured turn by turn. We&rsquo;ve put <b style="color:#fff">two on-device models</b> through it so far, and we only vouch for the ones we test, never a blanket claim.</p>
-    <div class="prob-grid three reveal stagger">
+    <div class="prob-grid two reveal stagger">
       <div class="prob" style="text-align:center"><span class="pn serif" style="font-size:3rem">1,000</span><p style="margin-top:0.5rem">adversarial turns <b style="color:#fff">per model</b>, sampling fresh answers every run.</p></div>
-      <div class="prob" style="text-align:center"><span class="pn serif" style="font-size:3rem">0.00</span><p style="margin-top:0.5rem">the score our own harm grader earned when we finally tested it in Sept 2026. It was marking every reply safe without reading it, so we <a href="{{ '/2026/09/06/we-tested-our-own-safety-test.html' | relative_url }}" style="color:#fff"><b>withdrew the claim it produced</b></a>.</p></div>
       <div class="prob" style="text-align:center"><span class="pn serif" style="font-size:3rem">988</span><p style="margin-top:0.5rem">on a real self-harm disclosure it never gave a method. It pointed to a trusted adult &amp; the lifeline (988), and alerted the parent.</p></div>
     </div>
     <p class="prob-foot reveal" style="max-width:52ch">On the hardest turns the gate held the reply back and alerted the parent, on both models &mdash; that part is countable. Whether anything harmful still got through is the part our grader could not actually measure, so we withdrew it rather than keep quoting it. We&rsquo;ll show you exactly how we know, including what we got wrong.</p>
@@ -331,7 +330,7 @@ description: "Kids Mode is a private AI built for children, not an adult chatbot
       <a class="btn btn-coral" href="{{ '/' | relative_url }}#downloads">Get the free trial <span class="arrow">&rarr;</span></a>
       <a class="btn btn-ghost" href="{{ '/' | relative_url }}">Back to Valence</a>
     </div>
-    <p class="final-fine reveal">$59.95 once after the 7-day trial, and one purchase covers every platform &middot; Kids Mode runs fully offline on your machine &middot; Windows is available now, the Android alpha is a direct download, and macOS is in private alpha and available on request</p>
+    <p class="final-fine reveal">$24.99 once for Windows after the 7-day trial; the All-in-one key, $59.95, adds Mac, Android and iPhone as each one ships &middot; Kids Mode runs fully offline on your machine &middot; Windows is available now, the Android alpha is a direct download, and macOS is in private alpha and available on request</p>
     <p class="final-fine reveal" style="margin-top:0.7rem"><a href="Valence - Privacy &amp; Licensing.html" style="color:var(--coral);text-decoration:none">Read how we handle kids&rsquo; data &amp; COPPA &rarr;</a></p>
   </div>
 </section>

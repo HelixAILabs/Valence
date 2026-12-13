@@ -53,6 +53,10 @@ redirect_from:
 .pg-buy .sec-head p.agree{font-size:0.92rem;color:var(--ink-soft);margin:0.5rem 0 0}
 .pg-buy .agree a{color:var(--coral)}
 @media (pointer:coarse){.pg-buy .btn{min-height:44px}}
+.pg-buy .key-note{font-size:0.84rem;color:var(--mute);margin:0.6rem 0 0;text-align:center}
+.pg-buy .foot-note a{color:var(--coral)}
+.pg-buy .sku.wide .wide-buy{display:flex;flex-direction:column}
+@media(max-width:600px){.pg-buy .sku .key-note.pad{display:none}}
 </style>
 
 <header class="hero">
@@ -77,12 +81,15 @@ redirect_from:
         <div class="price">$59.95<small> once</small></div>
         <p class="blurb">One key for Valence on Windows, Mac, Android and iPhone, including the ones still in alpha. No second purchase as each one arrives.</p>
       </div>
-      <a class="btn btn-coral" href="{{ site.valence_buy_url }}">Buy All-in-one key &rarr;</a>
+      <div class="wide-buy">
+        <a class="btn btn-coral" href="{{ site.valence_buy_url }}">Buy All-in-one key &rarr;</a>
+        <p class="key-note">Your key arrives by email.</p>
+      </div>
     </div>
 
     <div class="sub-head">
       <h3>Or just one platform</h3>
-      <p><b>Mac, Android and iPhone are in alpha</b>: the core works and the edges are rough. A platform key goes on sale when that app is released.</p>
+      <p><b>Mac, Android and iPhone are in alpha</b>: the core works and the edges are rough. The Windows and Android keys are on sale now. The Mac and iPhone keys go on sale when those apps are released.</p>
     </div>
     <div class="skus four">
 
@@ -91,35 +98,39 @@ redirect_from:
         <div class="price">$24.99<small> once</small></div>
         <p class="blurb">Unlocks Valence on Windows 10 and 11.</p>
         <a class="btn btn-coral" href="{{ site.valence_buy_url_windows }}">Buy Windows key &rarr;</a>
+        <p class="key-note">Your key arrives by email.</p>
         <p class="alt"><a href="{{ '/#downloads' | relative_url }}">Download for Windows</a></p>
       </div>
 
       <div class="sku">
-        <span class="plat">macOS<span class="stage">Alpha</span></span>
+        <span class="plat">macOS <span class="stage">Alpha</span></span>
         <div class="price">$24.99<small> once</small></div>
         <p class="blurb">Unlocks Valence on Mac. Apple Silicon (M-series) only. The alpha is by request until release.</p>
         <p class="wait">Not released yet</p>
+        <p class="key-note pad" aria-hidden="true">&nbsp;</p>
         <p class="alt"><a href="mailto:help@helixailabs.com?subject=macOS%20alpha%20access&amp;body=Hi%20Chase%2C%20I%27d%20like%20to%20try%20the%20Valence%20macOS%20alpha.">Ask for the Mac alpha</a></p>
       </div>
 
       <div class="sku">
-        <span class="plat">Android<span class="stage">Alpha</span></span>
+        <span class="plat">Android <span class="stage">Alpha</span></span>
         <div class="price">$14.99<small> once</small></div>
         <p class="blurb">Unlocks Valence on Android. Direct download for 64-bit Android 7.0+. Google Play comes later.</p>
         <a class="btn btn-coral" href="{{ site.valence_buy_url_android }}">Buy Android key &rarr;</a>
+        <p class="key-note">Your key arrives by email.</p>
         <p class="alt"><a href="https://helixailabs.com/valence/Valence-1.5.25-alpha-arm64.apk">Download the Android alpha</a></p>
       </div>
 
       <div class="sku">
-        <span class="plat">iPhone<span class="stage">Alpha</span></span>
+        <span class="plat">iPhone <span class="stage">Alpha</span></span>
         <div class="price">$14.99<small> once</small></div>
         <p class="blurb">Unlocks Valence on iPhone. Goes on sale the day the app is live on the App Store.</p>
         <p class="wait">In App Store review</p>
+        <p class="key-note pad" aria-hidden="true">&nbsp;</p>
         <p class="alt pad" aria-hidden="true">&nbsp;</p>
       </div>
 
     </div>
 
-    <p class="foot-note"><b>No refunds, here's why:</b> your key is verified offline, so once it's issued there's no switch I could flip to take it back, and I never deactivate a key for a customer in good standing. A refund would mean you keep the working software <b>and</b> get your money back. That's why the 7-day free trial is your test drive: buy only when you're sure. Full detail on <a href="{{ '/Valence - Privacy & Licensing.html' | relative_url | escape }}">Privacy &amp; Licensing</a> and in the <a href="{{ '/eula.html' | relative_url }}">EULA</a>.</p>
+    <p class="foot-note"><b>No refunds.</b> Your key is verified offline, so once it&rsquo;s issued I can&rsquo;t take it back. That&rsquo;s why the 7-day free trial comes first. <b>Problem with your key?</b> <a href="mailto:help@helixailabs.com?subject=Problem%20with%20my%20Valence%20key">Email me</a> and I&rsquo;ll fix it. Full detail on <a href="{{ '/Valence - Privacy & Licensing.html' | relative_url | escape }}">Privacy &amp; Licensing</a> and in the <a href="{{ '/eula.html' | relative_url }}">EULA</a>.</p>
   </div>
 </section>

@@ -127,6 +127,7 @@
 .pg-features .cc .note{font-size:0.92rem;margin-top:1.1rem;line-height:1.5}
 .pg-features .cc.rent .note{color:var(--mute-2)}
 .pg-features .cc.own .note{color:var(--mute)}
+.pg-features .cc .key-note{font-size:0.86rem;color:var(--mute);text-align:center;margin:0.7rem 0 0}
 .pg-features .money-foot{text-align:center;margin-top:2rem;font-size:1rem;color:#C6C8CF;max-width:60ch;margin-left:auto;margin-right:auto}
 .pg-features .money-foot b{color:#fff}
 .pg-features .kidsband{background:var(--ink);color:var(--paper)}
@@ -179,7 +180,7 @@
 .pg-features .story{background:var(--paper-2)}
 .pg-features .story-inner{max-width:780px;margin:0 auto}
 .pg-features .story-eyebrow{font-family:'Geist Mono',monospace;font-size:0.72rem;letter-spacing:0.16em;text-transform:uppercase;color:var(--coral)}
-.pg-features .story-open{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(1.7rem,2.8vw,2.5rem);line-height:1.08;letter-spacing:-0.01em;margin:1.2rem 0 0;max-width:23ch}
+.pg-features .story .story-open{font-family:'Instrument Serif',Georgia,serif;font-weight:400;font-size:clamp(2rem,3.4vw,2.7rem);line-height:1.08;letter-spacing:-0.01em;margin:1.2rem 0 0;max-width:23ch;color:var(--ink)}
 .pg-features .story p{font-size:1.08rem;color:var(--ink-soft);line-height:1.7;margin:1.3rem 0 0}
 .pg-features .story p b{color:var(--ink);font-weight:600}
 .pg-features .story p em{font-style:italic;color:var(--ink)}

@@ -60,8 +60,8 @@ description: "A calm, step-by-step walkthrough of Valence: install it, meet your
         <h3>Not sure which one? <em>Pick the small one.</em></h3>
         <p>The difference between them is only the <b>graphics support</b>. The <b>slim installer</b> fetches the one piece your card needs while it installs. The <b>all-in-one</b> carries every version in the box instead, which suits locked-down machines. <b>Either way your AI model is a separate one-time download on first run</b>, so neither installer is the whole thing on its own.</p>
         <ul class="mini stagger">
-          <li><b>Slim (~300&nbsp;MB)</b>: quickest to download, fetches the right graphics support for your PC</li>
-          <li><b>All-in-one (~810&nbsp;MB)</b>: every graphics backend in the box, nothing fetched while installing</li>
+          <li><b>Slim ({{ site.valence_slim_mb }}&nbsp;MB)</b>: quickest to download, fetches the right graphics support for your PC</li>
+          <li><b>All-in-one ({{ site.valence_full_mb }}&nbsp;MB)</b>: every graphics backend in the box, nothing fetched while installing</li>
           <li>Double-click the downloaded file and follow the prompts, that's it</li>
         </ul>
         <div class="tip">✻&nbsp;<span><b>Tip:</b> Each install updates itself in its own lane, so you never have to think about it again.</span></div>
@@ -70,21 +70,21 @@ description: "A calm, step-by-step walkthrough of Valence: install it, meet your
         <a class="dl-card dl-card--pick" href="{{ '/' | relative_url }}#downloads">
           <span class="dl-tag">Recommended</span>
           <span class="dl-name">Slim installer</span>
-          <span class="dl-size">about 300 MB</span>
+          <span class="dl-size">{{ site.valence_slim_mb }} MB</span>
           <span class="dl-note">Looks at your hardware during setup and fetches only the graphics support your PC actually uses.</span>
           <span class="dl-go">Get this one →</span>
         </a>
         <a class="dl-card" href="{{ '/' | relative_url }}#downloads">
           <span class="dl-tag">Also fine</span>
           <span class="dl-name">All-in-one installer</span>
-          <span class="dl-size">about 810 MB</span>
+          <span class="dl-size">{{ site.valence_full_mb }} MB</span>
           <span class="dl-note">Every graphics backend bundled, handy for locked-down PCs or maximum compatibility.</span>
           <span class="dl-go">Get this one →</span>
         </a>
       </div>
     </div>
 
-    <div class="headsup reveal">
+    <div class="headsup reveal" id="windows-warnings">
       <span class="hu-ey">Heads-up &middot; you&rsquo;ll only do this once</span>
       <h3>Windows will ask &ldquo;are you sure?&rdquo;. <em>That&rsquo;s normal</em>.</h3>
       <p class="hu-lead">Valence is brand new, so Windows hasn&rsquo;t seen it enough times to recognise it yet. You&rsquo;ll meet a few warnings the first time, not because anything is wrong, but because that&rsquo;s how Windows treats every new app until it becomes well-known. Here is <b>every screen you&rsquo;ll see, and exactly what to click</b>. Click any picture to enlarge it.</p>
@@ -95,7 +95,7 @@ description: "A calm, step-by-step walkthrough of Valence: install it, meet your
         <figure class="wstep">
           <div class="ws-head"><span class="ws-n">1</span><span class="ws-t">Your browser warns you</span></div>
           <div class="ws-shot">
-            <picture><source srcset="pics/install-1-download-warning.webp" type="image/webp"><img src="pics/install-1-download-warning.png" alt="Microsoft Edge downloads panel warning that Valence-1.4.1-slim.msi isn't commonly downloaded" loading="lazy" //></picture>
+            <picture><source srcset="pics/install-1-download-warning.webp" type="image/webp"><img src="pics/install-1-download-warning.png" alt="Microsoft Edge downloads panel warning that the Valence installer isn't commonly downloaded" loading="lazy" //></picture>
           </div>
           <figcaption>Edge says the file <b>&ldquo;isn&rsquo;t commonly downloaded&rdquo;</b>. Don&rsquo;t delete it. Click the <b>&hellip;</b> button on the right.</figcaption>
         </figure>

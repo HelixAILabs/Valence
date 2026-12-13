@@ -93,16 +93,13 @@
 /* ---- platform-themed download buttons ----
    Scoped `.btn.btn-*` (0,2,0) so they win against `.btn` without !important. */
 .btn .glyph{flex:0 0 auto}
-.btn.btn-win{background:linear-gradient(180deg,#0086F0 0%,#0067C0 100%);color:#fff;
-  box-shadow:0 6px 18px rgba(0,103,192,.30);position:relative;overflow:hidden;
-  transition:transform .18s ease,box-shadow .18s ease}
-.btn.btn-win:hover{filter:none;transform:translateY(-1px);box-shadow:0 11px 26px rgba(0,103,192,.42)}
-.btn.btn-win:active{transform:translateY(0);box-shadow:0 4px 12px rgba(0,103,192,.34)}
-.btn.btn-win .q{fill:#fff;transition:fill .3s ease}
-.btn.btn-win:hover .q1{fill:#F25022}
-.btn.btn-win:hover .q2{fill:#7FBA00;transition-delay:.06s}
-.btn.btn-win:hover .q3{fill:#00A4EF;transition-delay:.12s}
-.btn.btn-win:hover .q4{fill:#FFB900;transition-delay:.18s}
+/* The Windows download is the page's main action, so it wears the brand
+   colour it inherits from .btn (coral + glow) rather than a platform blue. */
+.btn.btn-win{position:relative;overflow:hidden;
+  transition:transform .18s ease,box-shadow .18s ease,filter .18s ease}
+.btn.btn-win:hover{transform:translateY(-1px)}
+.btn.btn-win:active{transform:translateY(0)}
+.btn.btn-win .q{fill:currentColor}
 .btn.btn-win::after{content:'';position:absolute;top:0;left:-65%;width:45%;height:100%;
   transform:skewX(-18deg);pointer-events:none;
   background:linear-gradient(90deg,rgba(255,255,255,0) 0%,rgba(255,255,255,.42) 50%,rgba(255,255,255,0) 100%)}
@@ -193,8 +190,6 @@
   transition:transform .18s ease,box-shadow .18s ease,filter .18s ease}
 #downloads .btn:hover{filter:brightness(1.06);text-decoration:none}
 #downloads .btn.btn-sm{font-size:.92rem;padding:.6rem 1.2rem}
-#downloads .btn.btn-win{background:linear-gradient(180deg,#0086F0 0%,#0067C0 100%);color:#fff;
-  box-shadow:0 6px 18px rgba(0,103,192,.30)}
 #downloads .btn.btn-apple{background:transparent;color:#fff;border:none;
   box-shadow:0 6px 22px rgba(200,109,215,.34),0 2px 12px rgba(91,141,239,.30)}
 #downloads .btn.btn-droid{background:#07120C;color:#3DDC84;border:1px solid rgba(61,220,132,.45);
@@ -226,3 +221,10 @@
 /* The one thing neither installer contains. Called out because "all-in-one"
    otherwise reads as "includes the model", which it does not. */
 #downloads .dl-model{border-left:2px solid var(--coral);padding-left:.9rem;margin-top:1rem}
+/* "Try it free" jumps here; keep the heading clear of the sticky header. */
+#downloads{scroll-margin-top:5.5rem}
+/* Said before the click, not after: the installer is unsigned and Windows
+   will say so. Links to the screen-by-screen walkthrough. */
+#downloads .dl-warn{font-size:.85rem;color:var(--ink-soft);margin:.1rem 0 .8rem}
+.key-note{font-size:.84rem;color:var(--mute)}
+

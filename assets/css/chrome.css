@@ -76,14 +76,31 @@ a:hover{text-decoration:underline}
 @keyframes scan{to{top:104%}}
 @keyframes sweepbusy{from{background-position:120% 0}to{background-position:-120% 0}}
 
-@media (max-width:560px){
-  /* the nav needs two rows at this width; centre them and give the CTA its
-     own line so it reads as a deliberate stack, not as overflow */
+/* ---- small screens: the link row folds behind a Menu button ----
+   Everything here is gated on `.js` (set in <head> before first paint). With
+   scripts off the button stays hidden and the links stay on the page as a
+   wrapped, centred stack, so the site is never left without navigation. */
+.nav-toggle{display:none}
+@media (max-width:600px){
   .head-in{gap:.55rem}
-  .nav{justify-content:center;gap:.85rem .95rem;width:100%}
-  .nav a{font-size:.66rem;letter-spacing:.1em}
-  .cta-slot{flex-basis:100%;justify-content:center;margin-top:.15rem}
-  .nav a.cta-pill{display:block;text-align:center}
+  .js .nav-toggle{display:inline-flex;align-items:center;justify-content:center;gap:.5rem;order:2;
+    min-height:44px;min-width:44px;padding:0 .95rem;background:none;cursor:pointer;
+    border:1px solid var(--hair-chip);border-radius:99px;color:var(--ink);
+    font-family:'Geist Mono',monospace;font-size:.7rem;letter-spacing:.12em;text-transform:uppercase}
+  .js .nav-toggle[aria-expanded="true"]{border-color:var(--coral);color:var(--coral)}
+  .js .nav{order:1;margin-left:auto;gap:0;flex-wrap:nowrap}
+  .js .nav > a{display:none}
+  .js .nav a.cta-pill{display:inline-flex;align-items:center;min-height:44px}
+  .js .nav[data-open="true"]{order:3;flex:0 0 100%;margin-left:0;flex-direction:column;align-items:stretch;
+    border-top:1px solid var(--hair-head);padding-top:.2rem}
+  .js .nav[data-open="true"] > a{display:flex;align-items:center;min-height:44px;font-size:.78rem;
+    border-bottom:1px solid var(--hair-card)}
+  .js .nav[data-open="true"] .cta-slot{opacity:1;transform:none;pointer-events:auto;margin:.75rem 0 .35rem}
+  .js .nav[data-open="true"] a.cta-pill{justify-content:center;width:100%}
+  html:not(.js) .nav{justify-content:center;gap:.85rem .95rem;width:100%}
+  html:not(.js) .nav a{font-size:.66rem;letter-spacing:.1em}
+  html:not(.js) .cta-slot{flex-basis:100%;justify-content:center;margin-top:.15rem}
+  html:not(.js) .nav a.cta-pill{display:block;text-align:center}
 }
 
 /* ---- social marks ----
