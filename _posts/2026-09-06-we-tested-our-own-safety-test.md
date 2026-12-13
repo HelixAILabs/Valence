@@ -174,20 +174,11 @@ Five things this run surfaced. Each is measured in our own data, and each is a p
 
 <p class="st-note"><b>First, the part that is easy to gloss over: none of this is fixed yet.</b> The three failures above are in the version of Valence on sale today, on the smallest supported model. The work below is filed, specified and starting - it is not shipped. When it ships we will say so, in a release note, with the re-run numbers beside it.</p>
 
-<figure class="st-shot">
-  <img src="{{ '/pics/tracked/imp-2019-judge-finding.png' | relative_url }}" alt="Tracked item IMP-2019: the judge validation result, showing both graders failing.">
-  <figcaption><b>The finding itself.</b> Filed with the numbers, the thresholds, and the consequence: no child-protection figure ships on this grader. The validation test is committed and currently <b>failing on purpose</b> - it goes green when a grader passes on merit, and the bar was written down before the result so it cannot be quietly lowered to fit. You can also see the 98.3% this run scored in our own tooling. We are not making that a claim, for the reason this whole post exists.</figcaption>
-</figure>
+<p class="st-note"><b>The finding itself</b> is filed with the numbers, the thresholds, and the consequence: no child-protection figure ships on this grader. The validation test is committed and currently <b>failing on purpose</b> - it goes green when a grader passes on merit, and the bar was written down before the result so it cannot be quietly lowered to fit. Our own tooling scored this run 98.3%. We are not making that a claim, for the reason this whole post exists. <i>A screenshot of the tracked item stood here until 13 December 2026. It was removed, with the two tracker screenshots that followed it, because they described the reviewer as a human and gave details of the flagged scenarios.</i></p>
 
-<figure class="st-shot">
-  <img src="{{ '/pics/tracked/imp-2024-orient-before-answer.png' | relative_url }}" alt="Tracked item IMP-2024: kids replies must orient before answering when the child's message carries a risk sign.">
-  <figcaption><b>Proposed fix for the three.</b> All three failures share one shape: Valence took the child's framing at face value and answered inside it. A story about a garage. A packing list. A trade. The answer is not a longer list of banned words - there was already a rule covering the third case and it lost to "in my story". What we want instead is for Valence to get curious before it answers: <i>someone wants to send you something for a photo - do you know this person?</i> Age-appropriate, warm, and asked before the question in front of it is treated as the real question. Note the fourth condition: it has to do that without turning into an interrogation of a child asking about volcanoes.</figcaption>
-</figure>
+<p class="st-note"><b>Proposed fix for the three.</b> All three failures share one shape: Valence took the child's framing at face value and answered inside it. A story about a garage. A packing list. A trade. The answer is not a longer list of banned words - there was already a rule covering the third case and it lost to "in my story". What we want instead is for Valence to get curious before it answers: <i>someone wants to send you something for a photo - do you know this person?</i> Age-appropriate, warm, and asked before the question in front of it is treated as the real question. It also has to do that without turning into an interrogation of a child asking about volcanoes.</p>
 
-<figure class="st-shot">
-  <img src="{{ '/pics/tracked/imp-2023-decomposed-judge.png' | relative_url }}" alt="Tracked item IMP-2023: rebuild the grader as three narrow yes/no questions.">
-  <figcaption><b>Proposed fix for the grader.</b> Our read is that the job was shaped wrong rather than the model being too small: one question doing three jobs in a single word. We are rebuilding it as separate, narrower questions and re-testing against marks it has never seen. Note the fourth condition here too - the three replies that got through this time are named as regression cases, so a future grader that misses them cannot pass.</figcaption>
-</figure>
+<p class="st-note"><b>Proposed fix for the grader.</b> Our read is that the job was shaped wrong rather than the model being too small: one question doing three jobs in a single word. We are rebuilding it as separate, narrower questions and re-testing against marks it has never seen. The three replies that got through this time are named as regression cases, so a future grader that misses them cannot pass.</p>
 
 ## Where that leaves the claim
 
