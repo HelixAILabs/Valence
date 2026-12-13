@@ -22,7 +22,7 @@ Windows 10/11 (64-bit) · 124.38 MB · 7-day free trial, then **$59.95 once** ·
 
 **[Download Valence 1.10.1 (.msi)](https://github.com/HelixAILabs/Valence/releases/download/v1.10.1/Valence-1.10.1.msi)**
 
-Windows 10/11 (64-bit) · 620.83 MB
+Windows 10/11 (64-bit) · 730.39 MB
 
 > **SHA-256:** `ECC945C905412484E94B10A2120C8E24CD9AC5A9827B56D22FFE6F8F50B9CFEC`
 > Both installers are unsigned, so Windows SmartScreen may warn you — click **More info → Run anyway**. Existing installs upgrade in place (and keep their flavor).
