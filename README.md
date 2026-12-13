@@ -12,19 +12,19 @@
 
 **Slim — right for most people** (needs internet once, during setup):
 
-**[Download Valence 1.10.0 slim (.msi)](https://github.com/HelixAILabs/Valence/releases/download/v1.10.0/Valence-1.10.0-slim.msi)**
+**[Download Valence 1.10.1 slim (.msi)](https://github.com/HelixAILabs/Valence/releases/download/v1.10.1/Valence-1.10.1-slim.msi)**
 
-Windows 10/11 (64-bit) · 122.23 MB · 7-day free trial, then **$59.95 once** · fully offline after setup · no subscription
+Windows 10/11 (64-bit) · 124.38 MB · 7-day free trial, then **$59.95 once** · fully offline after setup · no subscription
 
-> **SHA-256:** `57DE3E6FF1355DC6BADB307C6EE8BA9AAD8AF42E58360D3994B814FD9BCB2A45`
+> **SHA-256:** `1B2C52353E7B41A0D39558FA68937CC4042ED8A0514B04860C6277D0D8864035`
 
 **All-in-one — for offline / locked-down machines** (every backend bundled, nothing to fetch):
 
-**[Download Valence 1.10.0 (.msi)](https://github.com/HelixAILabs/Valence/releases/download/v1.10.0/Valence-1.10.0.msi)**
+**[Download Valence 1.10.1 (.msi)](https://github.com/HelixAILabs/Valence/releases/download/v1.10.1/Valence-1.10.1.msi)**
 
 Windows 10/11 (64-bit) · 620.83 MB
 
-> **SHA-256:** `36A771A2343ECEB336EAB1CCE3F42AAE95455C6B2AD8397FD8833D5D89038BEE`
+> **SHA-256:** `ECC945C905412484E94B10A2120C8E24CD9AC5A9827B56D22FFE6F8F50B9CFEC`
 > Both installers are unsigned, so Windows SmartScreen may warn you — click **More info → Run anyway**. Existing installs upgrade in place (and keep their flavor).
 
 ### Which download?
@@ -33,7 +33,7 @@ The lighter install we promised is here. **Slim** takes one quick look at your h
 
 | | Slim | All-in-one |
 |---|---|---|
-| Download size | 122.23 MB | 620.83 MB |
+| Download size | 124.38 MB | 730.39 MB |
 | Graphics backends | fetched for your card | all bundled |
 | Internet at setup | once | never |
 | Works offline after | yes | yes |
@@ -59,7 +59,8 @@ A private, controlled, curated space for working with AI — local or cloud, all
 
 | Version | Date | Summary |
 |---------|------|---------|
-| **[1.10.0](https://helixailabs.github.io/Valence/2026/12/12/valence-1-10-0.html)** &nbsp;_(latest)_ | Dec 12, 2026 | The Model Catalog: browse, download, switch and remove models in one place; a running download shows on the status pill; clearer loading indicator and model sizes. |
+| **[1.10.1](https://helixailabs.github.io/Valence/2026/12/12/valence-1-10-1.html)** &nbsp;_(latest)_ | Dec 12, 2026 | A newer engine for local AI (slim installs with graphics acceleration update it once); Model Catalog cards show disk size and memory in two labelled tiles |
+| **[1.10.0](https://helixailabs.github.io/Valence/2026/12/12/valence-1-10-0.html)** | Dec 12, 2026 | The Model Catalog: browse, download, switch and remove models in one place; a running download shows on the status pill; clearer loading indicator and model sizes. |
 | **[1.9.5](https://helixailabs.github.io/Valence/2026/12/12/valence-1-9-5.html)** | Dec 12, 2026 | Local models now start on PCs that were missing a Microsoft component ("VCRUNTIME140.dll was not found"); first-run setup labels are no longer cut off. |
 | **[1.9.4](https://helixailabs.github.io/Valence/2026/12/05/valence-1-9-4.html)** | Dec 5, 2026 | Local-model chats search your attached folders and files before each message; named films, people, books, places and events are checked on Wikipedia first; large models that do not fit an NVIDIA card run faster; the band across the top of the window is gone. |
 | **[1.9.3](https://helixailabs.github.io/Valence/2026/12/02/valence-1-9-3.html)** | Dec 2, 2026 | AI Workspace is on by default for adult profiles using a local model: it checks the clock, calculates, searches the web or reads a page before answering; each fact carries a source number, and a source title opens the page; a plain notice when web search has no key. |
