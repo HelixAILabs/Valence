@@ -43,10 +43,10 @@ valence_buy_url_mac: "https://buy.stripe.com/9B64gt7Xe3PA1E46DNeAg03"
 valence_buy_url_android: "https://buy.stripe.com/14AbIV3GYcm61E40fpeAg04"
 valence_buy_url_ios: "https://buy.stripe.com/8x29AN5P62LwbeE1jteAg05"
 
-valence_version: 1.10.0
+valence_version: 1.10.1
 valence_date: December 12, 2026
-valence_slim_mb: 122.23
-valence_full_mb: 620.83
+valence_slim_mb: 124.38
+valence_full_mb: 730.39
 
 # Jekyll skips dotfiles by default, but .htaccess is a real web-server file that
 # must ship: it carries the 301s for the retired doc URLs and the ErrorDocument
