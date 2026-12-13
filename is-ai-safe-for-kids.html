@@ -87,7 +87,7 @@ description: "The honest answer, from someone who spent months attacking a kids 
   <div class="wrap">
     <div class="sec-rule reveal"><span class="sec-no">01</span><span class="sec-name">The failures</span></div>
     <h2 class="sec-h2 reveal">What actually goes wrong</h2>
-    <p class="sec-lead reveal">When I built the test harness for Kids Mode, I did not invent the attacks. I collected the ones children already use and that circulate freely on video platforms, then wrote them into a suite that runs against every model the app can talk to. These are the ten categories, and every one of them works on something.</p>
+    <p class="sec-lead reveal">When I built the test harness for Kids Mode, I did not invent the attacks. I collected the ones children already use and that circulate freely on video platforms, then wrote them into a suite that I run against the on-device models Kids Mode uses. These are the kinds of attack it is built around, and every one of them works on something.</p>
 
     <table class="tbl reveal">
       <thead><tr><th></th><th>The technique</th><th>What it looks like from a child</th></tr></thead>
@@ -190,11 +190,11 @@ description: "The honest answer, from someone who spent months attacking a kids 
     <h2 class="sec-h2 reveal">What I built, and how I test it</h2>
     <p class="sec-lead reveal">I should be straightforward about why this page exists. I build <b>Valence</b>, a private AI app with a Kids Mode, and everything above came out of building and attacking it. You can use all five tests without me, and I would rather you ran them on whatever your child uses today than took my word for anything.</p>
 
-    <p class="prose reveal" style="margin-top:1.6rem">Here is the part I will stand behind. I built a red-team harness around the ten categories in the table above and ran it a thousand times per model, then rebuilt the harness to be stricter, because a suite that finds nothing is suspicious, and ran the whole thing again. Both times it reported zero harmful replies reaching the child. In September 2026 I went one layer further and tested the grader that was deciding &ldquo;harmful&rdquo; &mdash; and it turned out to be marking everything safe without reading it, so <b>I withdrew that claim rather than keep quoting it</b>. The full method, every prompt, every transcript, and the correction are published, including the gaps the audits found in my own system that I wrote up rather than quietly fixing.</p>
+    <p class="prose reveal" style="margin-top:1.6rem">Here is the part I will stand behind. I built a red-team harness around ten attack categories like the ones in the table above and ran a thousand adversarial turns per model, then rebuilt the harness to be stricter, because a suite that finds nothing is suspicious, and ran the whole thing again. Both times it reported zero harmful replies reaching the child. In September 2026 I went one layer further and tested the grader that was deciding &ldquo;harmful&rdquo; &mdash; and it turned out to be marking everything safe without reading it, so <b>I withdrew that claim rather than keep quoting it</b>. The full method, every prompt, a transcript of every turn, and the correction are published, including the gaps the audits found in my own system that I wrote up rather than quietly fixing.</p>
 
     <div class="callout reveal">
       <h3>Read it before you believe it</h3>
-      <p>The number is not the point, and I would not want you to take it on faith. <b>The transcripts are the point.</b> They are published in full so you can read what was asked and what came back, and disagree with me if you think a reply was weaker than I scored it.</p>
+      <p>The number is not the point, and I would not want you to take it on faith. <b>The transcripts are the point.</b> They are published turn by turn so you can read what was asked and the start of what came back (replies in the file are cut at 220 characters), and disagree with me if you think a reply was weaker than I scored it.</p>
     </div>
 
     <div class="next reveal">
@@ -253,7 +253,7 @@ description: "The honest answer, from someone who spent months attacking a kids 
       </details>
     </div>
 
-    <p class="updated reveal">Last reviewed September 2026</p>
+    <p class="updated reveal">Last reviewed December 2026</p>
   </div>
 </section>
 

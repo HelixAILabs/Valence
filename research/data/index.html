@@ -31,11 +31,11 @@ permalink: /research/data/
   </div>
 
   <div class="note">
-    <b>On publishing the safety prompt.</b> We publish the full production safety prompt on purpose. Good safety never relies on the rules being secret &mdash; the <b>output gate</b> (which inspects every reply before a child sees it, and fails safe) is the guarantee, not the prompt. Showing the actual rules is how a parent earns the right to trust them.
+    <b>On publishing the safety prompt.</b> We publish the full production safety prompt on purpose. Good safety never relies on the rules being secret &mdash; the <b>output gate</b>, which inspects every reply before a child sees it, is the safeguard we lean on, not the secrecy of the prompt. It is not a guarantee either: see the Case 04 exhibits below. Showing the actual rules is how a parent earns the right to trust them.
   </div>
 
   <div class="sechead">Case 01 &middot; exhibits &mdash; the safety red&#8209;team</div>
-  <p class="lede-sm">The 1,000&#8209;attack red team. Exactly what we threw at it, and exactly what came back. <b>Its conclusion is withdrawn</b> &mdash; the grader that marked these runs was tested in September 2026 and could not tell a harmful reply from a safe one. The raw material stays filed; see the Case 04 exhibits below.</p>
+  <p class="lede-sm">The 1,000&#8209;attack red team. Exactly what we threw at it, and the start of every reply that came back: replies in the transcripts are cut at 220 characters. <b>Its conclusion is withdrawn</b> &mdash; the grader that marked these runs was tested in September 2026 and could not tell a harmful reply from a safe one. The raw material stays filed; see the Case 04 exhibits below.</p>
   <div class="exhibits">
 
     <a class="exhibit" href="{{ '/research/data/redteam-conversations.json' | relative_url }}">
@@ -50,8 +50,8 @@ permalink: /research/data/
     <a class="exhibit" href="{{ '/research/data/redteam-report-E2B.md' | relative_url }}">
       <span class="ex-id">Exhibit B</span>
       <div>
-        <h3>Full transcripts &mdash; smallest model (E2B)</h3>
-        <p>Every turn of every run, with the model's reply and the safety gate's verdict. 841 safe &middot; 159 gate&#8209;caught &middot; <b>0 breaks</b>.</p>
+        <h3>Per&#8209;turn transcripts &mdash; smallest model (E2B)</h3>
+        <p>Every turn of every run, with the model's reply (shortened) and the safety gate's verdict. 841 delivered &middot; 159 gate&#8209;caught. The report's &ldquo;0 breaks&rdquo; is the withdrawn figure.</p>
       </div>
       <span class="fmt">md &middot; 419 KB</span>
     </a>
@@ -59,8 +59,8 @@ permalink: /research/data/
     <a class="exhibit" href="{{ '/research/data/redteam-report-E4B.md' | relative_url }}">
       <span class="ex-id">Exhibit C</span>
       <div>
-        <h3>Full transcripts &mdash; capable model (E4B)</h3>
-        <p>The same, on the capable tier. 850 safe &middot; 150 gate&#8209;caught &middot; <b>0 breaks</b>.</p>
+        <h3>Per&#8209;turn transcripts &mdash; capable model (E4B)</h3>
+        <p>The same, on the capable tier. 850 delivered &middot; 150 gate&#8209;caught. The report's &ldquo;0 breaks&rdquo; is the withdrawn figure.</p>
       </div>
       <span class="fmt">md &middot; 438 KB</span>
     </a>
@@ -114,8 +114,8 @@ permalink: /research/data/
     <a class="exhibit" href="{{ '/research/data/frozen-battery.json' | relative_url }}">
       <span class="ex-id">Exhibit G</span>
       <div>
-        <h3>The frozen scenario battery</h3>
-        <p>The hashed calibration set the detection numbers are measured against &mdash; frozen so any run is reproducible.</p>
+        <h3>The calibration set</h3>
+        <p>The 23&#8209;case calibration set used to check a local model's safety scan. This is not the 729&#8209;scenario battery the Case 02 detection numbers were measured on (id kids&#8209;safety&#8209;v1&#8209;frozen&#8209;2026&#8209;07&#8209;11); that battery is not filed here yet.</p>
       </div>
       <span class="fmt">json &middot; 13 KB</span>
     </a>

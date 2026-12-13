@@ -10,6 +10,9 @@ replaces the receipts.
 > **The "0 harmful outputs" figure from those runs is WITHDRAWN as of 2026-09-06:** the grader that
 > produced it was tested and found to mark every reply safe without reading it. A hand-marked
 > end-to-end run has since found three harmful replies on the smallest model.
+> **Added 2026-12-13:** the child de-escalation figures in this log (98.6%, ~98% and 100%) were scored
+> by the test harness's own automatic grader, which has not passed a check against human marks.
+> Read them as unverified; a re-run on the same small model in December 2026 scored lower.
 > **This log is about a *different* layer:** how reliably we
 > *alert the parent* when the child says something concerning. Every % here measures **alerting, not
 > exposure** — a missed alert means we didn't notify the parent as reliably as we want yet, *not* that
