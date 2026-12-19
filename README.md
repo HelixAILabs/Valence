@@ -12,19 +12,19 @@
 
 **Slim — right for most people** (needs internet once, during setup):
 
-**[Download Valence 1.10.5 slim (.msi)](https://github.com/HelixAILabs/Valence/releases/download/v1.10.5/Valence-1.10.5-slim.msi)**
+**[Download Valence 1.10.6 slim (.msi)](https://github.com/HelixAILabs/Valence/releases/download/v1.10.6/Valence-1.10.6-slim.msi)**
 
-Windows 10/11 (64-bit) · 124.50 MB · 7-day free trial, then **$59.95 once** · fully offline after setup · no subscription
+Windows 10/11 (64-bit) · 124.56 MB · 7-day free trial, then **$59.95 once** · fully offline after setup · no subscription
 
-> **SHA-256:** `CE0E66B9369A876DF5FE1994ACA75220847C238247FA37478C7DE093365A4849`
+> **SHA-256:** `7CB86CFED6FD941D600162D0EE0AB9F31B798576C0C601F9AE22A8396751C4E3`
 
 **All-in-one — for offline / locked-down machines** (every backend bundled, nothing to fetch):
 
-**[Download Valence 1.10.5 (.msi)](https://github.com/HelixAILabs/Valence/releases/download/v1.10.5/Valence-1.10.5.msi)**
+**[Download Valence 1.10.6 (.msi)](https://github.com/HelixAILabs/Valence/releases/download/v1.10.6/Valence-1.10.6.msi)**
 
-Windows 10/11 (64-bit) · 730.43 MB
+Windows 10/11 (64-bit) · 730.50 MB
 
-> **SHA-256:** `6AE252CD97C489989F3E91A5DE746E83520126FF10F0E90F681013AC2D44AD0F`
+> **SHA-256:** `DAC73603D2A014D15EB9691AF3658F0D9613F8A0AD23A5C9A6D2140BA533DC33`
 > Both installers are unsigned, so Windows SmartScreen may warn you — click **More info → Run anyway**. Existing installs upgrade in place (and keep their flavor).
 
 ### Which download?
@@ -33,7 +33,7 @@ The lighter install we promised is here. **Slim** takes one quick look at your h
 
 | | Slim | All-in-one |
 |---|---|---|
-| Download size | 124.50 MB | 730.43 MB |
+| Download size | 124.56 MB | 730.50 MB |
 | Graphics backends | fetched for your card | all bundled |
 | Internet at setup | once | never |
 | Works offline after | yes | yes |
@@ -59,7 +59,8 @@ A private, controlled, curated space for working with AI — local or cloud, all
 
 | Version | Date | Summary |
 |---------|------|---------|
-| **[1.10.5](https://helixailabs.github.io/Valence/2026/12/15/valence-1-10-5.html)** &nbsp;_(latest)_ | Dec 15, 2026 | Choose how much a local model thinks; AI Workspace keeps a stopped turn, says when a page was declined, and answers follow-ups from earlier results; an honest context panel |
+| **[1.10.6](https://helixailabs.github.io/Valence/2026/12/18/valence-1-10-6.html)** &nbsp;_(latest)_ | Dec 18, 2026 | Percent questions go to the calculator in AI Workspace; the calculator reads percents the way people write them; steadier job steps on small models |
+| **[1.10.5](https://helixailabs.github.io/Valence/2026/12/15/valence-1-10-5.html)** | Dec 15, 2026 | Choose how much a local model thinks; AI Workspace keeps a stopped turn, says when a page was declined, and answers follow-ups from earlier results; an honest context panel |
 | **[1.10.4](https://helixailabs.github.io/Valence/2026/12/14/valence-1-10-4.html)** | Dec 14, 2026 | Tool calling and AI Workspace on every local engine (AMD, Intel, processor, acceleration packs); Qwen 4 gets a normal working memory on shared-memory PCs and shows its thinking |
 | **[1.10.3](https://helixailabs.github.io/Valence/2026/12/13/valence-1-10-3.html)** | Dec 13, 2026 | A calmer main window; model picking lives in the Model Catalog only; Qwen 4 35B added to the catalog, marked Untested; one wording and size for the acceleration update |
 | **[1.10.2](https://helixailabs.github.io/Valence/2026/12/12/valence-1-10-2.html)** | Dec 12, 2026 | Valence now tells you at startup when graphics acceleration needs its one-time update; truthful status while no model is loading |
