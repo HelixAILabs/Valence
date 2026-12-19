@@ -1,19 +1,19 @@
 {
-  "version": "1.10.5",
-  "releaseDate": "2026-12-15",
-  "downloadUrl": "https://github.com/HelixAILabs/Valence/releases/download/v1.10.5/Valence-1.10.5.msi",
-  "sha256": "6AE252CD97C489989F3E91A5DE746E83520126FF10F0E90F681013AC2D44AD0F",
+  "version": "1.10.6",
+  "releaseDate": "2026-12-18",
+  "downloadUrl": "https://github.com/HelixAILabs/Valence/releases/download/v1.10.6/Valence-1.10.6.msi",
+  "sha256": "DAC73603D2A014D15EB9691AF3658F0D9613F8A0AD23A5C9A6D2140BA533DC33",
   "channel": "stable",
   "flavors": {
     "full": {
-      "downloadUrl": "https://github.com/HelixAILabs/Valence/releases/download/v1.10.5/Valence-1.10.5.msi",
-      "sha256": "6AE252CD97C489989F3E91A5DE746E83520126FF10F0E90F681013AC2D44AD0F",
-      "sizeBytes": 765914869
+      "downloadUrl": "https://github.com/HelixAILabs/Valence/releases/download/v1.10.6/Valence-1.10.6.msi",
+      "sha256": "DAC73603D2A014D15EB9691AF3658F0D9613F8A0AD23A5C9A6D2140BA533DC33",
+      "sizeBytes": 765980405
     },
     "slim": {
-      "downloadUrl": "https://github.com/HelixAILabs/Valence/releases/download/v1.10.5/Valence-1.10.5-slim.msi",
-      "sha256": "CE0E66B9369A876DF5FE1994ACA75220847C238247FA37478C7DE093365A4849",
-      "sizeBytes": 130552931
+      "downloadUrl": "https://github.com/HelixAILabs/Valence/releases/download/v1.10.6/Valence-1.10.6-slim.msi",
+      "sha256": "7CB86CFED6FD941D600162D0EE0AB9F31B798576C0C601F9AE22A8396751C4E3",
+      "sizeBytes": 130610275
     }
   }
 }
