@@ -1,6 +1,6 @@
 # Valence
 
-**A private, controlled, curated AI space** — every AI model you use, local or cloud, on your terms.
+**A private, controlled, curated AI space** — local AI models on your own computer, on your terms.
 
 [Website](https://helixailabs.com) · [Updates](https://helixailabs.github.io/Valence/updates/) · [News](https://helixailabs.github.io/Valence/news/) · [All releases](https://github.com/HelixAILabs/Valence/releases) · [Research](https://helixailabs.github.io/Valence/research/) · help@helixailabs.com
 
@@ -12,19 +12,19 @@
 
 **Slim — right for most people** (needs internet once, during setup):
 
-**[Download Valence 1.10.7 slim (.msi)](https://github.com/HelixAILabs/Valence/releases/download/v1.10.7/Valence-1.10.7-slim.msi)**
+**[Download Valence 1.10.8 slim (.msi)](https://github.com/HelixAILabs/Valence/releases/download/v1.10.8/Valence-1.10.8-slim.msi)**
 
 Windows 10/11 (64-bit) · 124.60 MB · 7-day free trial, then **$59.95 once** · fully offline after setup · no subscription
 
-> **SHA-256:** `A62410BC1AE16BA8C7E021CAFF6A43AC281990CB1C7B23B6593AEA7C61FEEF27`
+> **SHA-256:** `27A1C8AF7821C33344E87690141949AC9074520A387996C1BA84E6A01608176C`
 
 **All-in-one — for offline / locked-down machines** (every backend bundled, nothing to fetch):
 
-**[Download Valence 1.10.7 (.msi)](https://github.com/HelixAILabs/Valence/releases/download/v1.10.7/Valence-1.10.7.msi)**
+**[Download Valence 1.10.8 (.msi)](https://github.com/HelixAILabs/Valence/releases/download/v1.10.8/Valence-1.10.8.msi)**
 
-Windows 10/11 (64-bit) · 730.54 MB
+Windows 10/11 (64-bit) · 730.53 MB
 
-> **SHA-256:** `F2B3769916B83B415F8301278A9C79B64F21E774AC0BF157E0ED322985C003A9`
+> **SHA-256:** `AEA0DEA41CE32D83FC6869990CC521B08C5A1E2A8F2F728629C0C1C6B80414A7`
 > Both installers are unsigned, so Windows SmartScreen may warn you — click **More info → Run anyway**. Existing installs upgrade in place (and keep their flavor).
 
 ### Which download?
@@ -33,7 +33,7 @@ The lighter install we promised is here. **Slim** takes one quick look at your h
 
 | | Slim | All-in-one |
 |---|---|---|
-| Download size | 124.60 MB | 730.54 MB |
+| Download size | 124.60 MB | 730.53 MB |
 | Graphics backends | fetched for your card | all bundled |
 | Internet at setup | once | never |
 | Works offline after | yes | yes |
@@ -45,11 +45,11 @@ Either way, everything — your conversations, models, and memory — runs on yo
 
 ## What is Valence?
 
-A private, controlled, curated space for working with AI — local or cloud, all under your control.
+A private, controlled, curated space for working with AI — on your own computer, all under your control.
 
-- **Curated, cross-model** — OpenAI, Anthropic, Google, Azure, xAI, OpenRouter, Ollama, and on-device local models, all from one interface.
+- **Curated local models** — Gemma, Qwen and other on-device models, chosen and downloaded in the Model Catalog. From 1.10.8 Valence runs only on its own local models; cloud providers and Ollama were removed.
 - **Private by design** — conversations, memory, and documents stay on your computer. No account required.
-- **Fully local option** — download a model (Gemma, Qwen, …) and chat with nothing leaving your PC.
+- **Fully local** — download a model (Gemma, Qwen, …) and it runs on your PC. Your chats stay on your computer; if you turn web search on, your search words are sent to the search service.
 - **You're in control** — local memory you own, per-profile knowledge from your own documents, model compare, and X-Ray ("why did it answer that?").
 - **Kids Mode** — a locked-down chat for children with a parent dashboard, on-device safety, and daily time limits.
 
@@ -59,7 +59,8 @@ A private, controlled, curated space for working with AI — local or cloud, all
 
 | Version | Date | Summary |
 |---------|------|---------|
-| **[1.10.7](https://helixailabs.github.io/Valence/2026/12/20/valence-1-10-7.html)** &nbsp;_(latest)_ | Dec 20, 2026 | Security fix for content shown in replies; generated pages keep their styling; Qwen 4 long answers; follow-up search; Kids settings editable after setup; Agent mode (beta, off by default). The next update removes cloud providers. |
+| **[1.10.8](https://helixailabs.github.io/Valence/2026/12/21/valence-1-10-8.html)** &nbsp;_(latest)_ | Dec 21, 2026 | Valence now runs only on its own local models: cloud providers and Ollama are removed. Botly in the title bar with a card for Agent mode. A Kids menu fix. |
+| **[1.10.7](https://helixailabs.github.io/Valence/2026/12/20/valence-1-10-7.html)** | Dec 20, 2026 | Security fix for content shown in replies; generated pages keep their styling; Qwen 4 long answers; follow-up search; Kids settings editable after setup; Agent mode (beta, off by default). The next update removes cloud providers. |
 | **[1.10.6](https://helixailabs.github.io/Valence/2026/12/18/valence-1-10-6.html)** | Dec 18, 2026 | Percent questions go to the calculator in AI Workspace; the calculator reads percents the way people write them; steadier job steps on small models |
 | **[1.10.5](https://helixailabs.github.io/Valence/2026/12/15/valence-1-10-5.html)** | Dec 15, 2026 | Choose how much a local model thinks; AI Workspace keeps a stopped turn, says when a page was declined, and answers follow-ups from earlier results; an honest context panel |
 | **[1.10.4](https://helixailabs.github.io/Valence/2026/12/14/valence-1-10-4.html)** | Dec 14, 2026 | Tool calling and AI Workspace on every local engine (AMD, Intel, processor, acceleration packs); Qwen 4 gets a normal working memory on shared-memory PCs and shows its thinking |
