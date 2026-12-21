@@ -182,11 +182,11 @@
     }
     if (mem >= 8 || cores >= 8) {
       return ['Small local models should work here.',
-        'Expect comfortable speed on smaller models; larger ones may be slow without a dedicated graphics card. Cloud models run perfectly either way.'];
+        'Expect comfortable speed on smaller models; larger ones may be slow without a dedicated graphics card.'];
     }
     if (mem && mem <= 4) {
       return ['This machine looks light for local models.',
-        'You can still try the smallest models, and every cloud model works fine, with your history and memory kept local.'];
+        'You can still try the smallest models. Valence does a proper hardware check on first run and tells you what fits.'];
     }
     return ["Your browser wouldn't say much about this machine.",
       'No problem. Valence does a proper hardware check on first run and sets up a model that genuinely fits.'];

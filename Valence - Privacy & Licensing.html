@@ -8,7 +8,10 @@ nav: privacy
      master c7614633). There was no 1.8.4: SEQ-2031 (images), SEQ-2032 (HIVE) and SEQ-2084 (voice typing,
      which replaced SEQ-2030) shipped in 1.9.0 and are described here as current behaviour. SEQ-2016 (the
      Tavily key check runs in local-only mode and Kids profiles) was fixed in 1.9.2; the Tavily row is
-     updated to 1.9.2 (2026-11-19). Claim table with file:line evidence: reviews/SEQ-2035-1.9.0-CLAIMS.md in the app repo. -->
+     updated to 1.9.2 (2026-11-19). Claim table with file:line evidence: reviews/SEQ-2035-1.9.0-CLAIMS.md in the app repo.
+     2026-12-21 (1.10.8, IMP-2326): cloud AI providers and Ollama removed from the app. The "Using a cloud model" row,
+     the "Adults & frontier models" row and the provider-key wording were updated. The Kids rows that mention a cloud
+     model or the cloud safety scan were NOT re-verified against 1.10.8 and are left as written, pending the owner. -->
 <header class="hero">
   <div class="wrap">
 
@@ -57,8 +60,8 @@ nav: privacy
         <span class="v">The slim installer fetches the graphics-acceleration pack for your card <b>during setup</b>, and you can fetch one later <b>from Settings</b>. Packs come from our GitHub releases; the request reveals <b>which pack your machine asked for</b>. Every pack is <b>integrity-checked against a fingerprint built into the app</b> before it installs. The all-in-one installer already has every pack in the box.</span>
       </div>
       <div class="row">
-        <span class="k">Using a cloud model</span>
-        <span class="v">Optional. If you connect OpenAI, Anthropic, Google, Azure, xAI, OpenRouter, Vertex AI or Ollama <b>with your own key</b>, each message goes <b>directly to that provider</b>, on your account. That includes your prompt, the conversation so far, any memory, knowledge or web results Valence adds for context, and your attachments. OpenRouter requests also carry a header naming Valence as the app. Each provider has its own privacy policy; read theirs. <b>Helix is never in the middle.</b></span>
+        <span class="k">Cloud AI providers</span>
+        <span class="v"><b>Removed in version 1.10.8.</b> Valence now runs only on its own local models, so your messages are answered by the model on your computer. There is no longer a place to connect OpenAI, Anthropic, Google, Azure, xAI, OpenRouter, Vertex AI or Ollama, or to enter a key for them.</span>
       </div>
       <div class="row">
         <span class="k">Pictures in replies</span>
@@ -116,7 +119,7 @@ nav: privacy
       </div>
       <div class="row">
         <span class="k">Keys &amp; secrets</span>
-        <span class="v">Your <b>AI provider keys</b> and <b>Tavily key</b> are stored encrypted (DPAPI). <b>Tokens you give an MCP server are not yet</b>: they sit in the settings file in plain text, and that's being fixed. The email address inside your license key is also kept in that file. <!-- SEQ-2033 --></span>
+        <span class="v">Your <b>Tavily key</b> is stored encrypted (DPAPI). AI provider keys saved by an earlier version are not deleted, and stay encrypted the same way. <b>Tokens you give an MCP server are not yet</b>: they sit in the settings file in plain text, and that's being fixed. The email address inside your license key is also kept in that file. <!-- SEQ-2033 --></span>
       </div>
       <div class="row">
         <span class="k">The diagnostic log</span>
@@ -196,10 +199,6 @@ nav: privacy
         <span class="k">Parents hold the record</span>
         <span class="v">Everything Kids Mode keeps so you can review it lives <b>on the device, under your control</b>. <span class="green">Review or delete any of it, anytime.</span> It stays on the machine unless you turn on the cloud safety scan or choose to continue a child&rsquo;s chat on a cloud model.</span>
       </div>
-      <div class="row">
-        <span class="k">Adults &amp; frontier models</span>
-        <span class="v">Grown-ups who want frontier models privately can use pay-as-you-go endpoints like <b>Google Vertex AI</b>, which don't train on your data. Those are <b>not</b> available inside Kids Mode.</span>
-      </div>
     </div>
   </div>
 </section>
@@ -231,7 +230,7 @@ nav: privacy
       </div>
       <div class="row">
         <span class="k">What you do with it</span>
-        <span class="v">You're responsible for what you ask, what you do with the answers, and for following the rules of each AI provider you connect.</span>
+        <span class="v">You're responsible for what you ask and what you do with the answers.</span>
       </div>
       <div class="row">
         <span class="k">Kids Mode</span>

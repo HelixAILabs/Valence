@@ -34,7 +34,7 @@ description: "The complete Valence handbook in plain language: chatting, convers
       <div class="rail-group">
         <span class="rail-h">Your AI</span>
         <a class="rail-link" href="#local-ai">The built-in AI</a>
-        <a class="rail-link" href="#providers">Cloud providers</a>
+        <a class="rail-link" href="#providers">Cloud providers (removed)</a>
         <a class="rail-link" href="#status">The status badge</a>
       </div>
       <div class="rail-group">
@@ -117,7 +117,7 @@ description: "The complete Valence handbook in plain language: chatting, convers
         <h2>Files, images &amp; voice</h2>
         <p class="doc-lead">You can give Valence documents and pictures to work with.</p>
         <h3>Attachments</h3>
-        <p>The paperclip attaches text files, PDFs, and images. Long documents are split into chunks automatically so they fit the model's context. Images need a model that can see, most current cloud models can, and Valence tells you when the selected one can't.</p>
+        <p>The paperclip attaches text files, PDFs, and images. Long documents are split into chunks automatically so they fit the model's context. Images need a model that can see, and Valence tells you when the selected one can't.</p>
         <h3>Voice</h3>
         <p>Voice typing is <b>off in this version</b>. Valence only uses the speech recognition built into Windows, which works on your computer, so your voice is never sent online. That recognizer isn&rsquo;t accurate enough yet, so the microphone button explains this instead of listening, and <b>Ctrl + M</b> and <b>Ctrl + Alt + T</b> (push-to-talk) do the same.</p>
         <span class="where">The input bar at the bottom of the chat</span>
@@ -129,16 +129,13 @@ description: "The complete Valence handbook in plain language: chatting, convers
         <p class="doc-lead">Valence ships with an AI that runs on your own machine. No account, no key, no internet needed.</p>
         <p>It's set up during first run and is the right choice for most people, it's free, private, and works offline. <b>Gemma 4</b> is the recommended everyday model and the only family suitable for Kids Mode. <b>Qwen 3</b> is stronger at code, maths, and non-English conversation, but is more verbose and isn't offered for Kids Mode.</p>
         <p>The model library shows how much memory each model needs and dims any that your machine can't comfortably run, so you can't accidentally choose one that will crawl.</p>
-        <span class="where">Settings → AI Providers → Local AI</span>
+        <span class="where">Menu → Model Catalog, or Settings → Your AI</span>
       </section>
 
       <section class="doc-sec" id="providers">
         <h2>Cloud providers</h2>
-        <p class="doc-lead">Valence can also talk to the major cloud AIs using your own key.</p>
-        <p>Supported: <b>OpenAI</b>, <b>Anthropic</b> (Claude), <b>Google</b> (Gemini), <b>xAI</b> (Grok), <b>OpenRouter</b>, <b>Ollama</b>, plus <b>Azure OpenAI</b> and <b>Vertex AI</b> for business setups. You pay the provider directly; Valence takes no cut and never sees your conversations.</p>
-        <p>Keys are encrypted on your machine using Windows' own protection and are only ever sent to the provider they belong to. Switch provider or model from the dropdowns at the top of the chat.</p>
-        <p>Step-by-step help getting a key lives in the <a href="Valence - Guides.html#keys" style="color:var(--coral)">setup guides</a>.</p>
-        <span class="where">Settings → AI Providers</span>
+        <p class="doc-lead">Removed in version 1.10.8. Valence now runs only on its own built-in local models.</p>
+        <p>Connections to OpenAI, Anthropic (Claude), Google (Gemini), xAI (Grok), OpenRouter, Azure OpenAI, Vertex AI and Ollama are gone: there is no longer a place to enter an API key for an AI provider, and no provider switcher. Models are chosen and downloaded in the Model Catalog; see <a href="#local-ai" style="color:var(--coral)">The built-in AI</a> above, or the <a href="Valence - Guides.html#local" style="color:var(--coral)">setup guides</a>.</p>
       </section>
 
       <section class="doc-sec" id="status">
@@ -146,7 +143,6 @@ description: "The complete Valence handbook in plain language: chatting, convers
         <p class="doc-lead">A small pill beside the wordmark always says which AI you're using and where it runs.</p>
         <div class="kv">
           <div class="kv-row"><span class="k">Private · Ready</span><span class="v">A local model, running on your computer.</span></div>
-          <div class="kv-row"><span class="k">Online · Ready</span><span class="v">A cloud provider, running on their computers.</span></div>
           <div class="kv-row"><span class="k">Getting ready</span><span class="v">A local model is downloading or warming up.</span></div>
           <div class="kv-row"><span class="k">Set up your AI</span><span class="v">Nothing is configured yet.</span></div>
         </div>
@@ -208,7 +204,7 @@ description: "The complete Valence handbook in plain language: chatting, convers
       <section class="doc-sec" id="import">
         <h2>Importing chats</h2>
         <p class="doc-lead">Bring your history from ChatGPT, Claude, or Gemini.</p>
-        <p>Choose the provider, sign in through the browser window that opens, and confirm. Your conversations become searchable memories on your machine. They are not uploaded anywhere.</p>
+        <p>Choose the service, sign in through the browser window that opens, and confirm. Your conversations become searchable memories on your machine. They are not uploaded anywhere.</p>
         <p><b>ChatGPT</b> also accepts a ZIP export if you'd rather not sign in through Valence. <b>Gemini</b> has no bulk export, so it's read one conversation at a time and takes longer.</p>
         <span class="where">Settings → Memory → Browse &amp; Import</span>
       </section>
@@ -323,7 +319,7 @@ description: "The complete Valence handbook in plain language: chatting, convers
       <section class="doc-sec" id="compare">
         <h2>Comparing models</h2>
         <p class="doc-lead">Ask the same question of several AIs at once and read the answers side by side.</p>
-        <p>Pick the models you want, send one prompt, and compare. Useful when deciding whether a cloud model is actually worth it over your local one.</p>
+        <p>Pick the models you want, send one prompt, and compare.</p>
         <span class="where">Menu → More options → Compare models</span>
       </section>
 
@@ -358,8 +354,6 @@ description: "The complete Valence handbook in plain language: chatting, convers
         <p>Expected for a new app with no reputation yet. Keep the file from your browser's download menu, then on first open click <b>More info → Run anyway</b>. It only happens once.</p>
         <h3>The first reply is slow</h3>
         <p>A local model warms up the first time you use it after opening Valence. The status badge shows what's happening. After that it stays warm.</p>
-        <h3>A cloud provider rejects the key</h3>
-        <p>Re-copy the key, a stray space is the usual cause, and check the account still has credit.</p>
         <h3>It forgot something</h3>
         <p>Memory must be switched on, and it saves what looks important rather than everything. Open the Memory browser to see exactly what it kept.</p>
         <h3>Still stuck</h3>

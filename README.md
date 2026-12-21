@@ -1,6 +1,6 @@
 # Valence
 
-**A private, controlled, curated AI space**: every AI model you use, local or cloud, on your terms.
+**A private, controlled, curated AI space**: local AI models on your own computer, on your terms.
 
 [Website](https://helixailabs.com) · [Updates](https://helixailabs.com/updates/) · [News](https://helixailabs.com/news/) · [All releases](https://github.com/HelixAILabs/Valence/releases) · [Research](https://helixailabs.com/research/) · help@helixailabs.com
 
@@ -40,11 +40,11 @@ Either way, your conversations, models, and memory live on your machine, and Val
 
 ## What is Valence?
 
-A private, controlled, curated space for working with AI: local or cloud, all under your control.
+A private, controlled, curated space for working with AI: on your own computer, all under your control.
 
-- **Curated, cross-model**: OpenAI, Anthropic, Google, Azure, xAI, OpenRouter, Ollama, and on-device local models, all from one interface.
+- **Curated local models**: Gemma, Qwen and other on-device models, chosen and downloaded in the Model Catalog. From 1.10.8 Valence runs only on its own local models; cloud providers and Ollama were removed.
 - **Private by design**: conversations, memory, and documents stay on your computer. No account required.
-- **Fully local option**: download a model (Gemma, Qwen, …) and chat with nothing leaving your PC.
+- **Fully local**: download a model (Gemma, Qwen, …) and it runs on your PC. Your chats stay on your computer; if you turn web search on, your search words are sent to the search service.
 - **You're in control**: local memory you own, per-profile knowledge from your own documents, model compare, and X-Ray ("why did it answer that?").
 - **Kids Mode**: a locked-down chat for children with a parent dashboard, on-device safety, and daily time limits.
 
