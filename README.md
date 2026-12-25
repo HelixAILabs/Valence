@@ -12,19 +12,19 @@
 
 **Slim — right for most people** (needs internet once, during setup):
 
-**[Download Valence 1.10.8 slim (.msi)](https://github.com/HelixAILabs/Valence/releases/download/v1.10.8/Valence-1.10.8-slim.msi)**
+**[Download Valence 1.10.9 slim (.msi)](https://github.com/HelixAILabs/Valence/releases/download/v1.10.9/Valence-1.10.9-slim.msi)**
 
-Windows 10/11 (64-bit) · 124.60 MB · 7-day free trial, then **$59.95 once** · fully offline after setup · no subscription
+Windows 10/11 (64-bit) · 124.75 MB · 7-day free trial, then **$24.99 for Windows, or $59.95 for every platform, once** · fully offline after setup · no subscription
 
-> **SHA-256:** `27A1C8AF7821C33344E87690141949AC9074520A387996C1BA84E6A01608176C`
+> **SHA-256:** `6A20C58B1DDF9D2EE0894F7FEA131667F5B57FC2910E0F3497703CCF9FF4F5D2`
 
 **All-in-one — for offline / locked-down machines** (every backend bundled, nothing to fetch):
 
-**[Download Valence 1.10.8 (.msi)](https://github.com/HelixAILabs/Valence/releases/download/v1.10.8/Valence-1.10.8.msi)**
+**[Download Valence 1.10.9 (.msi)](https://github.com/HelixAILabs/Valence/releases/download/v1.10.9/Valence-1.10.9.msi)**
 
-Windows 10/11 (64-bit) · 730.53 MB
+Windows 10/11 (64-bit) · 730.67 MB
 
-> **SHA-256:** `AEA0DEA41CE32D83FC6869990CC521B08C5A1E2A8F2F728629C0C1C6B80414A7`
+> **SHA-256:** `85D4BE3CF348503C8FF34A81BCE2FA61E65ECFC66F25D04484CB4C3A9B930392`
 > Both installers are unsigned, so Windows SmartScreen may warn you — click **More info → Run anyway**. Existing installs upgrade in place (and keep their flavor).
 
 ### Which download?
@@ -33,7 +33,7 @@ The lighter install we promised is here. **Slim** takes one quick look at your h
 
 | | Slim | All-in-one |
 |---|---|---|
-| Download size | 124.60 MB | 730.53 MB |
+| Download size | 124.75 MB | 730.67 MB |
 | Graphics backends | fetched for your card | all bundled |
 | Internet at setup | once | never |
 | Works offline after | yes | yes |
@@ -59,7 +59,8 @@ A private, controlled, curated space for working with AI — on your own compute
 
 | Version | Date | Summary |
 |---------|------|---------|
-| **[1.10.8](https://helixailabs.github.io/Valence/2026/12/21/valence-1-10-8.html)** &nbsp;_(latest)_ | Dec 21, 2026 | Valence now runs only on its own local models: cloud providers and Ollama are removed. Botly in the title bar with a card for Agent mode. A Kids menu fix. |
+| **[1.10.9](https://helixailabs.github.io/Valence/2026/12/25/valence-1-10-9.html)** &nbsp;_(latest)_ | Dec 25, 2026 | Formulas show as proper maths while the reply arrives. Clearer AI Workspace steps and source numbers. With Agent mode on: Save to project, and typing "save that" opens the save card. A file-reading safety fix. |
+| **[1.10.8](https://helixailabs.github.io/Valence/2026/12/21/valence-1-10-8.html)** | Dec 21, 2026 | Valence now runs only on its own local models: cloud providers and Ollama are removed. Botly in the title bar with a card for Agent mode. A Kids menu fix. |
 | **[1.10.7](https://helixailabs.github.io/Valence/2026/12/20/valence-1-10-7.html)** | Dec 20, 2026 | Security fix for content shown in replies; generated pages keep their styling; Qwen 4 long answers; follow-up search; Kids settings editable after setup; Agent mode (beta, off by default). The next update removes cloud providers. |
 | **[1.10.6](https://helixailabs.github.io/Valence/2026/12/18/valence-1-10-6.html)** | Dec 18, 2026 | Percent questions go to the calculator in AI Workspace; the calculator reads percents the way people write them; steadier job steps on small models |
 | **[1.10.5](https://helixailabs.github.io/Valence/2026/12/15/valence-1-10-5.html)** | Dec 15, 2026 | Choose how much a local model thinks; AI Workspace keeps a stopped turn, says when a page was declined, and answers follow-ups from earlier results; an honest context panel |
